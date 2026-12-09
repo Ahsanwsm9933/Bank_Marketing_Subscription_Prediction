@@ -1,0 +1,14 @@
+QUICK START (WINDOWS)
+1. Open this project folder in VS Code.
+2. Terminal > New Terminal.
+3. Run:
+   py -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+   python -m streamlit run app.py
+4. Open http://localhost:8501
+
+If PowerShell blocks activation:
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Then activate again.
